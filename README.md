@@ -21,5 +21,5 @@
 <br>
 
  <div>
-  <img height="170" align="right" src="https://i.imgur.com/d75PxVH.png"/>
+  <img height="170" align="center" src="https://i.imgur.com/d75PxVH.png"/>
  </div>
