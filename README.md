@@ -24,11 +24,6 @@
 <br>
 <br>
 
- ## Contato
- <div>
-  <a href="https://www.instagram.com/luiszx_scxr/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-      <a href="https://wa.me/5585989921214?text=oi!%20vim%20do%20seu%20perfil%20do%20github%2C%20vamo%20conversar%3F" taget="_blank"><img loading="lazy" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
- </div>
  <div>
   <img height="170" align="right" src="https://i.imgur.com/d75PxVH.png"/>
  </div>
